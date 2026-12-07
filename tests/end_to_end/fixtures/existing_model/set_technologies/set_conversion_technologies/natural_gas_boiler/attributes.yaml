@@ -62,3 +62,15 @@ capacity_addition_unbounded:
 min_full_load_hours_fraction:
   default_value: 0
   unit: '1'
+demand_share_min:
+  default_value: 0.0
+  unit: '1'
+demand_share_max:
+  default_value: inf
+  unit: '1'
+input_share_min:
+  default_value: 0.0
+  unit: '1'
+input_share_max:
+  default_value: inf
+  unit: '1'
